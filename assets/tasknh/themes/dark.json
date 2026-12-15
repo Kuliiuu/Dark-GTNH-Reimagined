@@ -1,0 +1,76 @@
+{
+  "textColor": "#FFFFFF",
+  "textShadow": "false",
+  "panel": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/custom/c_background",
+      "imageWidth": 12,
+      "imageHeight": 12,
+      "border": 4
+    }
+  },
+  "button": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/custom/c_mc_button",
+      "imageWidth": 14,
+      "imageHeight": 14,
+      "border": 1
+    },
+    "iconColor": "#FFFFFF"
+  },
+  "button:hover": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/custom/c_mc_button_hover",
+      "imageWidth": 14,
+      "imageHeight": 14,
+      "border": 1
+    }
+  },
+  "toggleButton": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/custom/c_mc_button",
+      "imageWidth": 14,
+      "imageHeight": 14,
+      "border": 1
+    },
+    "textColor": "#FFFFFF",
+    "selectedBackground": {
+      "type": "texture",
+      "location": "modularui2:gui/custom/c_mc_button_pressed",
+      "imageWidth": 14,
+      "imageHeight": 14,
+      "border": 1
+    },
+    "selectedTextColor": "#FFFFFF",
+    "selectedIconColor": "#FFFFFF"
+  },
+  "toggleButton:hover": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/custom/c_mc_button_hover",
+      "imageWidth": 14,
+      "imageHeight": 14,
+      "border": 1
+    },
+    "selectedIconColor": "#FFFFFF"
+  },
+  "scrollbar": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/custom/c_scroll",
+      "imageWidth": 4,
+      "imageHeight": 4,
+      "border": 1
+    }
+  },
+  "itemSlot": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/custom/c_itemSlot"
+    }
+  }
+}

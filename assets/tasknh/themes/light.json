@@ -1,0 +1,86 @@
+{
+	"color": "0xFFF0F0F0",
+	"textColor": "0xFF222222",
+	"textShadow": true,
+	"panel": {
+		"background": {
+			"type": "texture",
+			"location": "modularui2:gui/custom/default/d_background",
+			"imageWidth": 12,
+			"imageHeight": 12,
+			"border": 4
+		},
+		"color": "0xFFF0F0F0"
+	},
+	"button": {
+		"background": {
+			"type": "texture",
+			"location": "modularui2:gui/custom/default/d_mc_button",
+			"imageWidth": 14,
+			"imageHeight": 14,
+			"border": 2
+		},
+		"color": "0xFFDDDDDD",
+		"textColor": "0xFF222222",
+		"textShadow": false
+	},
+	"button:hover": {
+		"background": {
+			"type": "texture",
+			"location": "modularui2:gui/custom/default/d_mc_button_hover",
+			"imageWidth": 14,
+			"imageHeight": 14,
+			"border": 2
+		},
+		"color": "0xFFFFFFFF",
+		"textColor": "0xFFFFFFA0",
+		"textShadow": false
+	},
+	"toggleButton": {
+		"background": {
+			"type": "texture",
+			"location": "modularui2:gui/custom/default/d_mc_button",
+			"imageWidth": 14,
+			"imageHeight": 14,
+			"border": 2
+		},
+		"selectedBackground": {
+			"type": "texture",
+			"location": "modularui2:gui/custom/default/d_mc_button_pressed",
+			"imageWidth": 14,
+			"imageHeight": 14,
+			"border": 2
+		},
+		"color": "0xFFDDDDDD",
+		"textColor": "0xFF222222",
+		"textShadow": true,
+		"selectedColor": "0xFFFFFFFF",
+		"selectedTextColor": "0xFFFFFFFF"
+	},
+	"toggleButton:hover": {
+		"background": {
+			"type": "texture",
+			"location": "modularui2:gui/custom/default/d_mc_button_hover",
+			"imageWidth": 14,
+			"imageHeight": 14,
+			"border": 2
+		},
+		"selectedBackground": {
+			"type": "texture",
+			"location": "modularui2:gui/custom/default/d_mc_button_pressed",
+			"imageWidth": 14,
+			"imageHeight": 14,
+			"border": 2
+		},
+		"color": "0xFFFFFFFF",
+		"textColor": "0xFFFFFFA0",
+		"textShadow": true,
+		"selectedColor": "0xFFFFFFFF",
+		"selectedTextColor": "0xFFFFFFFF"
+	},
+	"textField": {
+		"color": "0xFFFFFFFF",
+		"textColor": "0xFF222222",
+		"textShadow": false
+	}
+}

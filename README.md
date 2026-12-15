@@ -5,7 +5,7 @@
   
 <div align="center">
  <p><strong>A dark themed GUI resource pack made for <a href="https://www.gtnewhorizons.com" target="_blank">GT:NH</a></strong></p>
- <p>Current supported version: <strong>2.9.0</strong></p>
+ <p>Current supported version: <strong>2.9.3</strong></p>
  <p><strong>Angelica is now needed for text recoloring in GUIs</strong></p>
 </div>
      
