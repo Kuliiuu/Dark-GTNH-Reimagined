@@ -1,4 +1,3 @@
-
 <div align="center">
     <img width="200" height="200" alt="logo" src="https://github.com/Kuliiuu/Dark-GTNH-Reimagined/blob/main/packLarge.png?raw=true"/>
     <h1>Dark GTNH Reimagined</h1>
@@ -31,7 +30,7 @@ Color theme credit: <a href="https://www.youtube.com/@rembutquaglet">Youtube/@re
 <p>I strongly recommend using my pack <strong>together with Modernity</strong> (<a href="https://github.com/ABKQPO/Modernity-GTNH">ABKQPO/Modernity-GTNH</a>)</p></div>
 
 <div align="center"><h2>Issues</h2>
-<p>If you have any problems with the pack please make an issue here: <a href="https://github.com/Kuliiuu/Dark-GTNH-Reimagined/issues/new">New Issue</a><br>
+<p>If you have any problems with the pack please make an issue here: <a href="https://github.com/Kuliiuu/Dark-GTNH-Reimagined/issues/new">New Issue</a></p>
 
 <div align="center"><h2>License</h2>
 <p>This project is licensed under the<br>
