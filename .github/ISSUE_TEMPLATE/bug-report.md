@@ -1,9 +1,10 @@
 ---
 name: Bug report
-about: Get more info about what is wrong
+about: What is wrong?
 title: ''
-labels: ''
+labels: Bug
 assignees: ''
+type: Bug
 
 ---
 
