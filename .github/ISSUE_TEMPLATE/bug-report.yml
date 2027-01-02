@@ -1,0 +1,78 @@
+name: Bug report
+description: Report a missing or wrong texture, or any other problem
+title: "[Bug]: "
+labels: ["Bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Please fill in everything you can.
+
+  - type: dropdown
+    id: bug-type
+    attributes:
+      label: What's broken?
+      options:
+        - Wrong texture
+        - Missing texture
+        - Wrong colors
+        - Text related issue
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: affected-item
+    attributes:
+      label: Which GUI is affected?
+      description: The broken thing and the mod it's from, if you know.
+      placeholder: "e.g. Iron Chest GUI (Iron Chests)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the issue
+      description: What is wrong?
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Screenshots help the most. If you have one, please drag and drop it here.
+    validations:
+      required: false
+
+  - type: input
+    id: pack-version
+    attributes:
+      label: Dark Reimagined version
+      placeholder: "e.g. v293.3"
+    validations:
+      required: true
+
+  - type: input
+    id: gtnh-version
+    attributes:
+      label: GTNH version
+      placeholder: "e.g. 2.9.3 Stable"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: angelica
+    attributes:
+      label: Angelica
+      options:
+        - label: I'm using Angelica
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Got more to add?
+      description: Other useful information that might help.
+    validations:
+      required: false
